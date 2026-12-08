@@ -1,0 +1,8 @@
+title: Low Budget
+description: A Super-8 movie recording a trip to the Skelligs.
+author: Michael T. H. Scott
+theme: minima
+baseurl: /Low-Budget
+collections:
+  Low-Budget:
+    output: true
